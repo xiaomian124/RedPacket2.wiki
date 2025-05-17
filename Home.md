@@ -1,0 +1,1 @@
+这里是RedPacket2插件的WiKi！
